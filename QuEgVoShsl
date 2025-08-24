@@ -1,0 +1,11 @@
+```python
+import random
+
+animals = ["dog", "cat", "rabbit", "turtle", "elephant"]
+colors = ["red", "blue", "green", "yellow", "orange"]
+
+for i in range(10):
+    animal = random.choice(animals)
+    color = random.choice(colors)
+    print(f"The {animal} is {color}.")
+```
